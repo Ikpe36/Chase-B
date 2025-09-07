@@ -116,3 +116,34 @@ body {
 .login-card a:hover {
   text-decoration: underline;
 }
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 2rem auto; /* Added margin for spacing */
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1.5rem;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.product-card h2 {
+  font-size: 1.5rem;
+  color: #005EB8; /* Using the Chase blue for consistency */
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.product-card p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+}
